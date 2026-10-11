@@ -7,6 +7,10 @@
 
 A place to capture, store, and examine your HTTP requests.
 
+> [!NOTE]
+> RequestHole is deployed and ready to use at https://requesthole.com. It is
+> running with `ALLOW_MEDIA=false` for obvious reasons.
+
 ## Deployment
 
 The only prerequisite is [Docker](https://docs.docker.com/get-docker/) with
